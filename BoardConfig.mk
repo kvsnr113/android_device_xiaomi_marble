@@ -7,6 +7,11 @@
 # Inherit from the proprietary version
 include vendor/xiaomi/marble/BoardConfigVendor.mk
 
+# Inherit Miui Camera
+ifneq ($(wildcard device/xiaomi/miuicamera-marble/BoardConfig.mk),)
+include device/xiaomi/miuicamera-marble/BoardConfig.mk
+endif
+
 DEVICE_PATH := device/xiaomi/marble
 
 # A/B
