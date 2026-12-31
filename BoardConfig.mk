@@ -128,9 +128,9 @@ BOARD_BOOTCONFIG := \
     androidboot.init_fatal_reboot_target=recovery
 
 # Kernel modules
-first_stage_modules := $(strip $(shell cat $(TARGET_KERNEL_SOURCE)/modules.list.msm.waipio))
-second_stage_modules := $(strip $(shell cat $(DEVICE_PATH)/modules.list.second_stage))
-vendor_dlkm_exclusive_modules := $(strip $(shell cat $(DEVICE_PATH)/modules.list.vendor_dlkm))
+first_stage_modules := $(strip $(shell cat $(TARGET_KERNEL_SOURCE)/modules.list.marble))
+second_stage_modules := $(strip $(shell cat $(TARGET_KERNEL_SOURCE)/modules.list.marble.second_stage))
+vendor_dlkm_exclusive_modules := $(strip $(shell cat $(TARGET_KERNEL_SOURCE)/modules.list.marble.vendor_dlkm))
 
 BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD += $(first_stage_modules)
 BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD += $(first_stage_modules) $(second_stage_modules)
