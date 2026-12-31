@@ -4,6 +4,9 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+# Inherit from the proprietary version
+include vendor/xiaomi/marble/BoardConfigVendor.mk
+
 DEVICE_PATH := device/xiaomi/marble
 KERNEL_PATH := $(DEVICE_PATH)-kernel
 
@@ -270,6 +273,3 @@ WIFI_HIDL_FEATURE_AWARE := true
 WIFI_HIDL_FEATURE_DUAL_INTERFACE := true
 WIFI_HIDL_UNIFIED_SUPPLICANT_SERVICE_RC_ENTRY := true
 WPA_SUPPLICANT_VERSION := VER_0_8_X
-
-# Inherit from the proprietary version
--include vendor/xiaomi/marble/BoardConfigVendor.mk
